@@ -6,23 +6,21 @@ import os
 import sys
 
 import pandas as pd
-
 from tqdm import tqdm
 
 from etl.enums import ColumnTypesEnum
 from etl.util import (
+    get_article_date_from_data,
     get_article_info_from_name,
+    get_article_journal_from_data,
     get_drug_info_from_name,
     remove_file_extension,
-    get_article_journal_from_data,
-    get_article_date_from_data,
 )
 
 
 class ETL:
     def __init__(self):
         """ETL Instance. Extract, transform and load data to a graph-oriented JSON file."""
-        pass
 
     def run(self, data_folder: str, if_exists: str) -> bool:
         """Run the ETL."""
@@ -345,7 +343,7 @@ class ETL:
         """
 
         file_name = remove_file_extension(file_path)
-        if remove_file_extension(file_name) in data.keys():
+        if remove_file_extension(file_name) in data:
             match if_exists:
                 case "append":
                     data[file_name] = pd.concat(
@@ -383,7 +381,7 @@ class ETL:
         """
 
         file_name = remove_file_extension(file_path)
-        if remove_file_extension(file_name) in data.keys():
+        if remove_file_extension(file_name) in data:
             match if_exists:
                 case "append":
                     data[file_name] = pd.concat(

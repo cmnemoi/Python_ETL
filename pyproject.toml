@@ -22,3 +22,7 @@ test = [
 dev = [
     "pytest-watcher>=0.6.3",
 ]
+
+[tool.ruff.lint.per-file-ignores]
+# Several columns share the same type on purpose.
+"etl/enums.py" = ["PIE796"]

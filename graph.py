@@ -90,12 +90,10 @@ def graph() -> bool:
 
     pos = nx.spring_layout(graph)
 
-    edge_labels = dict(
-        [
-            ((n1, n2), f'{attributes["relationship"]} the {attributes["date"]}')
-            for n1, n2, attributes in graph.edges(data=True)
-        ]
-    )
+    edge_labels = {
+        (n1, n2): f"{attributes['relationship']} the {attributes['date']}"
+        for n1, n2, attributes in graph.edges(data=True)
+    }
 
     plt.figure(figsize=(12, 8))
 
