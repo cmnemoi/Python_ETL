@@ -5,20 +5,20 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "matplotlib>=3.9.2",
-    "networkx>=3.4.2",
+    "matplotlib>=3.11.2",
+    "networkx>=3.6.1",
     "pandas>=2.2.3",
-    "tqdm>=4.67.0",
+    "tqdm>=4.70.2",
 ]
 
 [dependency-groups]
 lint = [
-    "ruff>=0.7.3",
+    "ruff>=0.17.8",
 ]
 test = [
     "pytest-cov>=6.0.0",
     "pytest>=8.3.3",
 ]
 dev = [
-    "pytest-watcher>=0.4.3",
+    "pytest-watcher>=0.6.3",
 ]
