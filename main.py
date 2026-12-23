@@ -46,7 +46,5 @@ if __name__ == "__main__":
         get_journal_which_quotes_the_most_amount_of_drugs(pd.read_json("data.json"))
     )
     print(
-        'The journal which quotes the most amount of drugs is "{}" with {} different drugs.'.format(
-            most_prolific_journal, nb_of_drugs
-        )
+        f'The journal which quotes the most amount of drugs is "{most_prolific_journal}" with {nb_of_drugs} different drugs.'
     )

@@ -1,5 +1,5 @@
-import pytest
 import pandas as pd
+import pytest
 
 from etl.util import get_drug_info_from_name
 
